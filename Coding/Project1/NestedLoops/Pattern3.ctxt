@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Pattern3
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Pattern3\ here.\r\n\ Write\ a\ description\ of\ class\ Pattern2\ here.\r\n\ Write\ a\ description\ of\ class\ Pattern1\ here.\r\n\ WAP\ to\ input\ N\ and\ input\ a\ character\r\n\ to\ print\ the\ following\ patterns.\r\n\ Enter\ number\ of\ rows\:\ 5\r\n\ Enter\ character\ \:\ \#\ \ \ \ \ \ \ \ \ \r\n\ \ \#\ \#\ \#\ \#\ \#\ \#\ \#\ \#\ \#\ \r\n\ \ \ \ \#\ \#\ \#\ \#\ \#\ \#\ \#\r\n\ \ \ \ \ \ \#\ \#\ \#\ \#\ \#\r\n\ \ \ \ \ \ \ \ \#\ \#\ \#\r\n\ \ \ \ \ \ \ \ \ \ \#\r\n\ \ \ \ \ \ \ \ \#\ \#\ \#\r\n\ \ \ \ \ \ \#\ \#\ \#\ \#\ \#\r\n\ \ \ \ \#\ \#\ \#\ \#\ \#\ \#\ \#\r\n\ \ \#\ \#\ \#\ \#\ \#\ \#\ \#\ \#\ \#\ \r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

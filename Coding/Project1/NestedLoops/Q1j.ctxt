@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Q1j
+comment0.text=\r\n\ \t\r\n\ \t1\ 2\ 3\ 4\ 5\r\n\t\ \ 2\ 3\ 4\ 5\r\n\t\ \ \ \ 3\ 4\ 5\r\n\t\ \ \ \ \ \ 4\ 5\r\n\t\ \ \ \ \ \ \ \ 5\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Q5
+comment0.text=\r\n\ Description\ of\ class\ Q5\ here.\r\n\ Display\ all\ the\ numbers\ between\ m\ and\ n\ input\ from\ the<br>\r\n\ keyboard\ (where\ m\ <\ n,\ m\ >\ 0,\ n\ >\ 0),\ check\ and\ display\ the\ <br>\r\n\ numbers\ that\ are\ perfect\ square.\ e.g.\ 25,\ 36,\ 49,\ ...\ are\ said\ to\ <br>\r\n\ be\ perfect\ square\ number.<br>\r\n\ [A\ number\ is\ said\ to\ be\ a\ perfect\ square\ if\ its\ square\ root\ is\ an\ integer\ number]\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Q2
+comment0.text=\r\n\ Description\ of\ class\ Q2\ here.<br>\r\n\ Program\ to\ input\ any\ N\ numbers(including\ positive\ and\ negative)<br>\r\n\ Perform\ the\ following\ task.<br>\r\n\ (a)\ Count\ and\ display\ the\ positive\ numbers<br>\r\n\ (b)\ Count\ and\ display\ the\ negative\ numbers<br>\r\n\ (c)\ Display\ the\ sum\ of\ positive\ numbers<br>\r\n\ (d)\ Display\ the\ sum\ of\ negative\ numbers<br>\r\n\ @author\ (Shiv)\r\n\ @version\ (1.0\ 27/03/2024)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2
