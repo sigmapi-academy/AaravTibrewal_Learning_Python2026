@@ -1,0 +1,16 @@
+#BlueJ class context
+#Sat Dec 12 19:19:52 IST 2026
+comment0.target=Student
+comment0.text=\r\n Write a description of class Student here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.target=Student()
+comment2.params=rn nm em
+comment2.target=Student(int, java.lang.String, java.lang.String)
+comment2.text=\r\n Student() parametrized Constructor \r\n @param rn int Enter roll number\r\n @param nm String Enter name of Student\r\n @param em String Enter the email of Student\r\n
+comment3.params=st
+comment3.target=Student(Student)
+comment3.text=\r\n Copy constructor, here we pass Object of the class as parameter\r\n
+comment4.target=void input()
+comment5.target=void display()
+comment6.params=args
+comment6.target=void main(java.lang.String[])
+numComments=7
